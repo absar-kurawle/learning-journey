@@ -21,3 +21,9 @@ Hi, I'm Absar Kurawle. This repository tracks my journey learning Data Engineeri
 ## About Me
 
 Aspiring Data Engineer, currently learning Git, Python, and SQL as part of a structured learning path.
+
+## Next Steps
+
+- Continue building projects and documenting weekly progress here
+- Start Week 2 topics as they're assigned
+- Explore Python basics for data manipulation
